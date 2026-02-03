@@ -1,0 +1,121 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "Welcome\nThis is my MGT 100 website."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Oliver Xia",
+    "section": "",
+    "text": "Welcome to my website!"
+  },
+  {
+    "objectID": "about.html#about-me",
+    "href": "about.html#about-me",
+    "title": "Oliver Xia",
+    "section": "About Me",
+    "text": "About Me\nHi, I’m Oliver Xia. I’m building this website for MGT 100 to practice creating and publishing a simple academic profile using Quarto."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "Oliver Xia",
+    "section": "Education",
+    "text": "Education\nUniversity of California San Diego (UCSD)\nBusiness Economics"
+  },
+  {
+    "objectID": "about.html#interests",
+    "href": "about.html#interests",
+    "title": "Oliver Xia",
+    "section": "Interests",
+    "text": "Interests\nI’m interested in business strategy, decision making, and how data can support real world problem solving."
+  },
+  {
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
+    "title": "Oliver Xia",
+    "section": "Skills",
+    "text": "Skills\nR and RStudio\nBasic data analysis\nQuarto website building"
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "Oliver Xia",
+    "section": "Contact",
+    "text": "Contact\nEmail: h3xia@ucsd.edu"
+  },
+  {
+    "objectID": "Resume.html",
+    "href": "Resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "University of California, San Diego (UCSD)\nBachelor of Science in Business Economics"
+  },
+  {
+    "objectID": "Resume.html#education",
+    "href": "Resume.html#education",
+    "title": "Resume",
+    "section": "",
+    "text": "University of California, San Diego (UCSD)\nBachelor of Science in Business Economics"
+  },
+  {
+    "objectID": "Resume.html#coursework",
+    "href": "Resume.html#coursework",
+    "title": "Resume",
+    "section": "Coursework",
+    "text": "Coursework\n\nMGT 100: Business Strategy and Management\n\nMicroeconomics & Macroeconomics\n\nBusiness Analytics and Data Analysis"
+  },
+  {
+    "objectID": "Resume.html#skills",
+    "href": "Resume.html#skills",
+    "title": "Resume",
+    "section": "Skills",
+    "text": "Skills\n\nProgramming & Tools: R, RStudio, Quarto\n\nData Analysis: Data cleaning, basic statistical analysis, visualization\n\nWeb & Technical Skills: Academic website development using Quarto and GitHub Pages\n\nProfessional Skills: Written communication, structured problem solving"
+  },
+  {
+    "objectID": "Resume.html#experience",
+    "href": "Resume.html#experience",
+    "title": "Resume",
+    "section": "Experience",
+    "text": "Experience\nStudent Project – MGT 100\n- Designed and built a personal academic website using Quarto\n- Organized content including biography, resume, and course-related materials\n- Published and maintained the website using GitHub Pages\n- Applied basic principles of professional presentation and information structure"
+  },
+  {
+    "objectID": "Resume.html#contact",
+    "href": "Resume.html#contact",
+    "title": "Resume",
+    "section": "Contact",
+    "text": "Contact\n\nEmail: h3xia@ucsd.edu"
+  },
+  {
+    "objectID": "blog/first-post.html",
+    "href": "blog/first-post.html",
+    "title": "Learning Quarto and Building My Website",
+    "section": "",
+    "text": "In MGT 100, I learned how to build a simple academic website using Quarto and GitHub Pages. This project helped me understand how technical tools can be used to present information clearly and professionally."
+  },
+  {
+    "objectID": "blog/first-post.html#what-i-learned",
+    "href": "blog/first-post.html#what-i-learned",
+    "title": "Learning Quarto and Building My Website",
+    "section": "",
+    "text": "In MGT 100, I learned how to build a simple academic website using Quarto and GitHub Pages. This project helped me understand how technical tools can be used to present information clearly and professionally."
+  },
+  {
+    "objectID": "blog/first-post.html#why-this-matters",
+    "href": "blog/first-post.html#why-this-matters",
+    "title": "Learning Quarto and Building My Website",
+    "section": "Why This Matters",
+    "text": "Why This Matters\nBuilding this website improved my ability to organize content, think about structure, and communicate ideas effectively. These skills are useful not only in business courses, but also in future academic and professional work."
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Learning Quarto and Building My Website\n\n\n\n\n\n\n\n\nFeb 2, 2026\n\n\n\n\n\nNo matching items"
+  }
+]
